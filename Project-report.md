@@ -1,5 +1,3 @@
-# Project report
-
 ## Preliminary Analysis
 I started the project reading the requirements and briefly analyzing the documentation and the main features of (i) the external libraries required for the project (`react-navigation` and `mobX`, in particular), and (ii) the `TMDB` API.
 
