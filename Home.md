@@ -57,10 +57,10 @@ Finally, I performed some layout improvement and I added the possibility to see 
 - Actual time to complete the work: 25 hours
 
 ### Programming Language
-Given the limited time available to develop the project and the limited knowledge of `Typescript`, I preferred to use `JavaScript` to "improve" the development speed at the cost of security. I know I should prefer I compiled programming language, but quickly analyzing the goals of the project I think this could have a minor impact on your final evaluation.
+Given the limited time available to develop the project and the limited knowledge of `Typescript`, I preferred to use `JavaScript` to "improve" the development speed at the cost of security. I know I should prefer a compiled programming language, but quickly analyzing the main goals of the project I think this could have a minor impact on your final evaluation.
 
 ### Testing
-The development process should involves an incremental generation of test cases to verify the quality and ensure the correctness of the application. Honestly, I did not have time to setup `detox`, learn the syntax and generate test cases. But if this can have a great impact on your final evaluation a can create some test cases in the next days.
+The development process should involves an incremental generation of test cases to verify the quality and ensure the correctness of the application. Honestly, I did not have time to setup `detox`, learn the syntax and generate test cases. But if this can have a great impact on your final evaluation I can create some test cases in the next days.
 
 ### Responsiveness
 I checked the correctness of the layout only on two `Android` emulators (Pixel 4 API 29, and Nexus 5 API 29). I cannot guarantee the perfect responsiveness on all the screens.
