@@ -14,7 +14,8 @@ Firstly, I implemented the main stack navigators, composed of:
 - A `Home` screen that shows a carousel of the popular movies, other than three different collections of movies (the current playing movies, the upcoming movies, and the top rated movies)
 - A `Movie` screen that shows the details of a selected movie (the poster, an overview, the realease date, the trailer) and a collection of similar movies.
 - A `Genres` screen that displays the list of all the genres in the TMDB database.
-- A `Genre` screen that displays a collection of movies for the selected genre.○
+- A `Genre` screen that displays a collection of movies for the selected genre.
+
 To roughly test the behavior of the screens and populate them with data, I mocked the data with the results of real API calls perfomed to the TMDB servers, with `Postman`.
 
 Then I created the tab navigator of the application and I implemented the api calls to the TMDB servers to fetch real data.
